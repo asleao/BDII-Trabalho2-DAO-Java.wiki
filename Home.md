@@ -1,1 +1,3 @@
-Welcome to the BDII-Trabalho2-DAO-Java wiki!
+#Bem vindo à Wiki do repositório
+
+Veja a página "Getting Started" para mais detalhes
